@@ -1,0 +1,253 @@
+{
+  "browser": "158.0.8127.0",
+  "viewport": "1365×850 desktop; 320×720 mobile",
+  "method": "Guided browser walkthrough; observations recorded without automated test verdicts.",
+  "observations": [
+    {
+      "id": "M-01",
+      "observed": {
+        "heading": "Sign in",
+        "emailMissing": true,
+        "focused": {
+          "tag": "INPUT",
+          "name": "email"
+        }
+      }
+    },
+    {
+      "id": "M-02",
+      "observed": {
+        "message": "Invalid email or password",
+        "heading": "Sign in"
+      },
+      "evidence": "screenshots/M-02.png"
+    },
+    {
+      "id": "M-03",
+      "observed": {
+        "heading": "Made for the everyday.",
+        "cart": "Cart (0)",
+        "catalogue": 4
+      }
+    },
+    {
+      "id": "M-04",
+      "observed": {
+        "unavailableLabel": "Out of stock",
+        "disabled": true,
+        "cart": "Cart (0)"
+      }
+    },
+    {
+      "id": "M-05",
+      "observed": {
+        "empty": true,
+        "checkoutDisabled": true,
+        "totals": {
+          "subtotal": "$0.00",
+          "discount": "$0.00",
+          "shipping": "$0.00",
+          "total": "$0.00"
+        }
+      }
+    },
+    {
+      "id": "M-06",
+      "observed": {
+        "subtotal": "$75.00",
+        "discount": "$0.00",
+        "shipping": "$6.00",
+        "total": "$81.00"
+      }
+    },
+    {
+      "id": "M-07",
+      "observed": {
+        "subtotal": "$100.00",
+        "discount": "$0.00",
+        "shipping": "$0.00",
+        "total": "$100.00"
+      },
+      "evidence": "screenshots/M-07.png"
+    },
+    {
+      "id": "M-08",
+      "observed": {
+        "subtotal": "$100.00",
+        "discount": "$10.00",
+        "shipping": "$0.00",
+        "total": "$90.00"
+      },
+      "evidence": "screenshots/M-08.png"
+    },
+    {
+      "id": "M-09",
+      "observed": {
+        "message": "Promo code is invalid",
+        "totals": {
+          "subtotal": "$100.00",
+          "discount": "$10.00",
+          "shipping": "$0.00",
+          "total": "$90.00"
+        }
+      }
+    },
+    {
+      "id": "M-10",
+      "observed": {
+        "cart": "Cart (2)",
+        "promo": "NORTH10",
+        "totals": {
+          "subtotal": "$100.00",
+          "discount": "$10.00",
+          "shipping": "$0.00",
+          "total": "$90.00"
+        }
+      }
+    },
+    {
+      "id": "M-11",
+      "observed": {
+        "quantity": "2",
+        "totals": {
+          "subtotal": "$125.00",
+          "discount": "$12.50",
+          "shipping": "$0.00",
+          "total": "$112.50"
+        }
+      }
+    },
+    {
+      "id": "M-12",
+      "observed": {
+        "removedCount": 0,
+        "cart": "Cart (1)",
+        "totals": {
+          "subtotal": "$75.00",
+          "discount": "$7.50",
+          "shipping": "$6.00",
+          "total": "$73.50"
+        }
+      }
+    },
+    {
+      "id": "M-13",
+      "observed": {
+        "heading": "Checkout",
+        "postalMissing": true,
+        "focused": {
+          "tag": "INPUT",
+          "name": "postal"
+        }
+      }
+    },
+    {
+      "id": "M-14",
+      "observed": {
+        "heading": "Checkout",
+        "message": "Complete all shipping details",
+        "cart": "Cart (1)"
+      }
+    },
+    {
+      "id": "M-15",
+      "observed": {
+        "heading": "Thank you, Alex Morgan.",
+        "orderRef": "a6620e94-e01b-46e6-adf8-93fc0544837e",
+        "cart": "Cart (0)",
+        "totals": {
+          "subtotal": "$75.00",
+          "discount": "$7.50",
+          "shipping": "$6.00",
+          "total": "$73.50"
+        }
+      },
+      "evidence": "screenshots/M-15.png"
+    },
+    {
+      "id": "M-16",
+      "observed": {
+        "sessionA": "Cart (1)",
+        "sessionB": "Cart (0)"
+      }
+    },
+    {
+      "id": "M-17",
+      "observed": {
+        "heading": "Sign in",
+        "cartNav": 0
+      }
+    },
+    {
+      "id": "M-18",
+      "observed": {
+        "quantity": "5",
+        "increaseDisabled": true,
+        "totals": {
+          "subtotal": "$125.00",
+          "discount": "$0.00",
+          "shipping": "$0.00",
+          "total": "$125.00"
+        }
+      }
+    },
+    {
+      "id": "M-19",
+      "observed": {
+        "catalogueButtonEnabled": true,
+        "message": "Quantity exceeds available stock or is invalid",
+        "cart": "Cart (5)"
+      },
+      "evidence": "screenshots/M-19.png"
+    },
+    {
+      "id": "M-20",
+      "observed": {
+        "before": {
+          "tag": "BUTTON",
+          "name": "Increase Trail Bottle quantity"
+        },
+        "after": {
+          "tag": "BODY",
+          "name": "✳ NORTHSTAR\n        SUPPLY\n      ShopCart (2)Sign out\n    \n "
+        },
+        "nextTab": {
+          "tag": "BUTTON",
+          "name": "Decrease Trail Bottle quantity"
+        },
+        "quantity": "2"
+      },
+      "evidence": "screenshots/M-20.png"
+    },
+    {
+      "id": "M-21",
+      "observed": {
+        "widths": {
+          "viewport": 320,
+          "document": 320,
+          "checkoutRect": {
+            "x": 43,
+            "y": 912.625,
+            "width": 109.671875,
+            "height": 46,
+            "top": 912.625,
+            "right": 152.671875,
+            "bottom": 958.625,
+            "left": 43
+          }
+        },
+        "checkoutVisible": true,
+        "cart": "Cart (1)",
+        "scrolledCheckoutRect": {
+          "x": 43,
+          "y": 495.625,
+          "width": 109.671875,
+          "height": 46
+        },
+        "checkoutActivatedHeading": "Checkout"
+      },
+      "evidence": "screenshots/M-21.png",
+      "additionalEvidence": "screenshots/M-21-cta.png"
+    }
+  ]
+}

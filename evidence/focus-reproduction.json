@@ -1,0 +1,39 @@
+{
+  "finding": "MQ-001",
+  "runs": [
+    {
+      "browser": "Chromium",
+      "version": "158.0.8127.0",
+      "initial": {
+        "tag": "BUTTON",
+        "label": "Increase Trail Bottle quantity"
+      },
+      "after": {
+        "tag": "BODY",
+        "label": null
+      },
+      "next": {
+        "tag": "BUTTON",
+        "label": "Decrease Trail Bottle quantity"
+      },
+      "qty": "2"
+    },
+    {
+      "browser": "Firefox",
+      "version": "162.0.1",
+      "initial": {
+        "tag": "BUTTON",
+        "label": "Increase Trail Bottle quantity"
+      },
+      "after": {
+        "tag": "BODY",
+        "label": null
+      },
+      "next": {
+        "tag": "BUTTON",
+        "label": "Decrease Trail Bottle quantity"
+      },
+      "qty": "2"
+    }
+  ]
+}

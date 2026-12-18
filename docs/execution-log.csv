@@ -1,0 +1,22 @@
+Case ID,Expected result,Observed result,Verdict,Finding,Evidence
+M-01,Sign-in remains visible; email is required and receives focus.,Sign in remained; email missing=true; focus email input.,PASS,,evidence/observations.json
+M-02,Invalid email or password error; sign-in remains.,Exact error displayed; remained on Sign in.,PASS,,evidence/observations.json; evidence/screenshots/M-02.png
+M-03,Catalogue of 4 products; Cart (0).,"Catalogue heading, 4 articles, Cart (0).",PASS,,evidence/observations.json
+M-04,Out of stock action is disabled; cart remains empty.,Out of stock label; disabled; Cart (0).,PASS,,evidence/observations.json
+M-05,Empty message; checkout disabled; all amounts $0.,"Empty message, disabled checkout, $0.00 for all totals.",PASS,,evidence/observations.json
+M-06,Subtotal $75; discount $0; shipping $6; total $81.,$75 / $0 / $6 / $81.,PASS,,evidence/observations.json
+M-07,Subtotal $100; shipping $0; total $100.,$100 / $0 / $0 / $100.,PASS,,evidence/observations.json; evidence/screenshots/M-07.png
+M-08,Discount $10; shipping $0; total $90; pre-discount threshold applies.,$100 / $10 / $0 / $90.,PASS,,evidence/observations.json; evidence/screenshots/M-08.png
+M-09,Promo rejected; prior $10 discount and $90 total unchanged.,Promo code is invalid; $100 / $10 / $0 / $90.,PASS,,evidence/observations.json
+M-10,Cart (2); NORTH10; total $90.,Cart (2); NORTH10; $100 / $10 / $0 / $90.,PASS,,evidence/observations.json
+M-11,Bottle quantity 2; subtotal $125; discount $12.50; shipping $0; total $112.50.,Quantity 2; $125 / $12.50 / $0 / $112.50.,PASS,,evidence/observations.json
+M-12,Cart (1); bottle absent; $75 subtotal; $7.50 discount; $6 shipping; $73.50 total.,Bottle absent; Cart (1); $75 / $7.50 / $6 / $73.50.,PASS,,evidence/observations.json
+M-13,Checkout remains; missing postal is highlighted/focused.,Checkout remained; postal missing=true; postal input focused.,PASS,,evidence/observations.json
+M-14,Complete all shipping details error; cart unchanged; no confirmation.,Exact error displayed; Checkout remained; Cart (1).,PASS,,evidence/observations.json
+M-15,Thank-you heading; order reference; $73.50 order total; Cart (0).,"Thank you, Alex Morgan.; generated UUID; Cart (0); $73.50 total.",PASS,,evidence/observations.json; evidence/screenshots/M-15.png
+M-16,A retains Cart (1); B begins Cart (0).,A Cart (1); B Cart (0).,PASS,,evidence/observations.json
+M-17,Sign in visible after refresh; cart nav unavailable.,Sign in displayed; cart nav count 0.,PASS,,evidence/observations.json
+M-18,Quantity 5; increase button disabled; subtotal $125; total $125.,5 units; increase disabled; $125 / $0 / $0 / $125.,PASS,,evidence/observations.json
+M-19,Quantity remains 5; excess addition rejected with warning.,Catalogue Add enabled; warning displayed; Cart (5).,PASS,MQ-002,evidence/observations.json; evidence/screenshots/M-19.png
+M-20,Quantity 2; activated control retains focus or meaningful equivalent is focused.,Quantity 2; active element BODY; next Tab reached Decrease control; reproduced in Chromium and Firefox.,FAIL,MQ-001,evidence/observations.json; evidence/screenshots/M-20.png
+M-21,No horizontal document overflow; Checkout reachable and opens checkout view.,Document/viewport 320px; scrolled CTA inside viewport; Checkout heading observed.,PASS,,evidence/observations.json; evidence/screenshots/M-21.png
